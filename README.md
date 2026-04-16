@@ -8,7 +8,7 @@ Stay updated with the latest exam results from all major education boards and un
 🔗 **Live Site:** [result.pk/exam-results.html](https://www.result.pk/exam-results.html/)
 
 ## Features
-- Latest results for [BISE boards]([url](https://biserwp.result.pk/)) (All Punjab, Sindh, KPK, Balochistan, AJK)
+- Latest results for [BISE boards]([url](https://biserwp.result.pk/) (All Punjab, Sindh, KPK, Balochistan, AJK)
 - University results (semester, annual, entry tests)
 - Roll number slip downloads
 - Result gazette access
@@ -21,7 +21,7 @@ Stay updated with the latest exam results from all major education boards and un
 - Private Boards
 
 ## Why This Repo?
-This repository serves as a reference hub for exam-related data, result announcements, and [educational updates]([url](https://www.result.pk/educom/)) in Pakistan.
+This repository serves as a reference hub for exam-related data, result announcements, and [educational updates]([url](https://www.result.pk/educom/) in Pakistan.
 
 ## Quick Access
 - **Check Results:** [result.pk/exam-results.html](https://www.result.pk/exam-results.html/)
